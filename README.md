@@ -1,6 +1,6 @@
 # HRT synthetic images
 
-Synthetic image inputs for *Heterogeneous Recurrence Tensor Analysis for Characterizing State-Dependent Spatial Structures* by Yujie Wang and Cheng-Bang Chen.
+Synthetic image inputs for *Heterogeneous Recurrence Tensor Analysis for Characterizing State-Dependent Spatial Structures* by Cheng-Bang Chen.
 
 ![Synthetic images and state maps](hrt_synthetic/HRT_Synthetic_Overview.png)
 
