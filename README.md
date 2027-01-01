@@ -2,9 +2,14 @@
 
 Synthetic image inputs for *Heterogeneous Recurrence Tensor Analysis for Characterizing State-Dependent Spatial Structures* by Cheng-Bang Chen.
 
+## Data availability
+
+- **Original synthetic data.** The [synthetic images and numerical arrays](hrt_synthetic/) and the [Python script that generates them](generate_hrt_synthetic_images.py) are available in this repository.
+- **External reference data.** The lung and colon histopathology experiments used the [LC25000 dataset by Borkowski et al. (2019)](https://github.com/tampapath/lung_colon_image_set). The authors provide download instructions and citation details on their dataset page. The histopathology images are not redistributed here.
+
 ![Synthetic images and state maps](hrt_synthetic/HRT_Synthetic_Overview.png)
 
-## Data
+## Synthetic images
 
 | Manuscript | Inputs | Resolution |
 |---|---|---|
@@ -12,7 +17,7 @@ Synthetic image inputs for *Heterogeneous Recurrence Tensor Analysis for Charact
 | [Fig. 7](hrt_synthetic/fig7) | Pattern A and its intensity inversion, Pattern B | 89 rows × 96 columns |
 | [Fig. 8](hrt_synthetic/fig8) | Uniform noise, spatial AR(2), compound cyclic, periodic surface and smooth multipeak | 256 × 256 sources and 128 × 128 analysis grids |
 
-The full smooth multipeak field also underlies Figs. 5 and 6. This repository covers synthetic inputs only. It excludes histopathology images, recurrence quantification and classifier training.
+The full smooth multipeak field also underlies Figs. 5 and 6. The generation script does not perform recurrence quantification or classifier training.
 
 ## Reproduce the images
 
